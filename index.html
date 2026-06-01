@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Викторина</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Викторина</h1>
+    
+    <div class="progress-bar-container">
+        <div class="progress-bar-fill" id="progressBarFill"></div>
+    </div>
+    <div class="progress-text" id="progressText">Вопрос 1 из 10</div>
+
+    <div id="quizBlock">
+        <div class="question-text" id="questionText">Загрузка...</div>
+        <div class="answers-list" id="answersList"></div>
+    </div>
+
+    <div id="resultBlock" style="display: none;">
+        <div class="result-score" id="resultScore"></div>
+        <div class="result-details" id="resultDetails"></div>
+    </div>
+
+    <div class="buttons-panel">
+        <button id="restartBtn" class="btn restart-btn">Начать заново</button>
+        <button id="resultsBtn" class="btn results-btn" style="display: none;">Показать результаты</button>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
